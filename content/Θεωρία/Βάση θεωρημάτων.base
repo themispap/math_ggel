@@ -1,0 +1,17 @@
+views:
+  - type: list
+    name: Λίστα θεωρημάτων
+    filters:
+      and:
+        - note["Τύπος σημείωσης"] == "Θεώρημα"
+    groupBy:
+      property: Απόδειξη
+      direction: ASC
+    order:
+      - file.name
+      - Ενότητα
+    sort:
+      - property: α/α
+        direction: ASC
+    markers: number
+    indentProperties: false

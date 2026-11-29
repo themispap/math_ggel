@@ -1,0 +1,6 @@
+views:
+  - type: table
+    name: Προβολή
+    filters:
+      and:
+        - Ενότητα == "Πανελλαδικές εξετάσεις"

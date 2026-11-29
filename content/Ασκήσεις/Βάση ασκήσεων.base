@@ -1,0 +1,15 @@
+views:
+  - type: table
+    name: Προβολή
+    filters:
+      and:
+        - note["Τύπος σημείωσης"] == "Άσκηση"
+    groupBy:
+      property: Ενότητα
+      direction: ASC
+    order:
+      - file.name
+      - tags
+    sort: []
+    columnSize:
+      file.name: 138

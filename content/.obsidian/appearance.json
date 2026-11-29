@@ -1,0 +1,7 @@
+{
+  "showRibbon": false,
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "hide-links-pdf"
+  ]
+}

@@ -1,0 +1,13 @@
+views:
+  - type: list
+    name: Λίστα ορισμών
+    filters:
+      and:
+        - note["Τύπος σημείωσης"] == "Ορισμός"
+    order:
+      - file.name
+      - Ενότητα
+    sort:
+      - property: α/α
+        direction: ASC
+    markers: number
