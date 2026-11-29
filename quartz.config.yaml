@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: themispap.github.io/math_ggel
+  baseUrl: themispap.github.io
   ignorePatterns:
     - private
     - templates
