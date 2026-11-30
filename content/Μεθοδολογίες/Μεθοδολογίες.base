@@ -1,0 +1,8 @@
+views:
+  - type: table
+    name: Προβολή
+    filters:
+      and:
+        - note["Τύπος σημείωσης"] == "Μεθοδολογία"
+    order:
+      - file.name
