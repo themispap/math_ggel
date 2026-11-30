@@ -1,0 +1,22 @@
+views:
+  - type: table
+    name: Λίστα θεμάτων πανελλαδικών
+    filters:
+      and:
+        - note["Τύπος σημείωσης"] == "Θέμα εξετάσεων"
+        - Ενότητα == "Πανελλαδικές εξετάσεις"
+    groupBy:
+      property: Έτος
+      direction: ASC
+    order:
+      - file.name
+      - Έτος
+      - Θέμα
+      - Επαναληπτικές
+    sort:
+      - property: Επαναληπτικές
+        direction: ASC
+      - property: Έτος
+        direction: ASC
+      - property: Θέμα
+        direction: ASC
