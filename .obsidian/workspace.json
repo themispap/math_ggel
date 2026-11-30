@@ -1,0 +1,186 @@
+{
+  "main": {
+    "id": "8c22b29d13232027",
+    "type": "split",
+    "children": [
+      {
+        "id": "03929238415ba067",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1ff895be9be85ae0",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Νέα καρτέλα"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "16ac44ca7e10531c",
+    "type": "split",
+    "children": [
+      {
+        "id": "92da48a619238d69",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "af79099a80e254f7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Εξερεύνηση Αρχείων"
+            }
+          },
+          {
+            "id": "b3bfed9ed48ee379",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Αναζήτηση"
+            }
+          },
+          {
+            "id": "c63f8b31bbdfc442",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Σελιδοδείκτες"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "082040347ee53613",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ce3cabf5093af10",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "47bf9fd44540af38",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Οπισθοσύνδεσμοι"
+            }
+          },
+          {
+            "id": "81c65ddfb4eeb9e0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Εξερχόμενοι σύνδεσμοι"
+            }
+          },
+          {
+            "id": "600daeca13868ff7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Ετικέτες"
+            }
+          },
+          {
+            "id": "1c6f3dd8a120f740",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Όλες οι ιδιότητες"
+            }
+          },
+          {
+            "id": "ed6bbffd9032b155",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Περίγραμμα"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Άνοιγμα γρήγορης αλλαγής": false,
+      "graph:Άνοιγμα προβολή γράφου": false,
+      "canvas:Δημιουργία νέου καμβά": false,
+      "daily-notes:Άνοιγμα σημερινής σημείωσης": false,
+      "templates:Εισαγωγή προτύπου": false,
+      "command-palette:Άνοιγμα παλέτας εντολών": false,
+      "bases:Δημιουργία νέας βάσης": false
+    }
+  },
+  "active": "1ff895be9be85ae0",
+  "lastOpenFiles": []
+}
