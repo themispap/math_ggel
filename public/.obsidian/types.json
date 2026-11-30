@@ -1,0 +1,10 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Επαναληπτικές": "checkbox",
+    "Απόδειξη": "checkbox",
+    "unlisted": "checkbox"
+  }
+}

@@ -1,0 +1,23 @@
+views:
+  - type: table
+    name: Προβολή
+    filters:
+      and:
+        - note["Τύπος σημείωσης"] == "Θέμα εξετάσεων"
+    groupBy:
+      property: Έτος
+      direction: DESC
+    order:
+      - file.name
+      - Θέμα
+      - Έτος
+      - Επαναληπτικές
+    sort:
+      - property: Επαναληπτικές
+        direction: ASC
+      - property: Θέμα
+        direction: ASC
+    columnSize:
+      file.name: 187
+      note.Θέμα: 44
+      note.Επαναληπτικές: 141

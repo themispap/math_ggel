@@ -4,6 +4,7 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "Επαναληπτικές": "checkbox",
-    "Απόδειξη": "checkbox"
+    "Απόδειξη": "checkbox",
+    "unlisted": "checkbox"
   }
 }
