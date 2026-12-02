@@ -7,4 +7,9 @@ views:
     order:
       - file.name
       - Ενότητα
-    sort: []
+    sort:
+      - property: α/α
+        direction: ASC
+    columnSize:
+      file.name: 514
+      note.Ενότητα: 301
