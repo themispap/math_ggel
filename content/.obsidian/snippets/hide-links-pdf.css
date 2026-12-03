@@ -2,7 +2,9 @@
   .print a,
   .print .internal-link,
   .print .external-link,
-  .print .markdown-embed-title {
+  .print .markdown-embed-title,
+  .markdown-embed-title,
+  .internal-embed .markdown-embed-title{
     display: none !important;
   }
 
