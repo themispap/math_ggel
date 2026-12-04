@@ -3,5 +3,6 @@
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "markdown-embed-title"
-  ]
+  ],
+  "accentColor": ""
 }
