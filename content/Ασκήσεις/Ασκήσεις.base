@@ -11,5 +11,4 @@ views:
       - file.name
       - tags
     sort: []
-    columnSize:
-      file.name: 138
+    columnSize: {}
