@@ -1,0 +1,8 @@
+{
+  "showRibbon": false,
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "markdown-embed-title"
+  ],
+  "accentColor": ""
+}
