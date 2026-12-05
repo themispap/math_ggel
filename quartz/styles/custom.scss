@@ -1,3 +1,59 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Dark Mode: #3a87ad & #c97a3d παλέτα
+html[saved-theme="dark"] {
+  a,
+  .internal-link,
+  .external-link {
+    color: #63a4c7;
+
+    &:hover {
+      color: #df9356;
+    }
+  }
+
+  strong,
+  b {
+    color: #df9356;
+  }
+
+  h1 { color: #6fb1d4; }
+  h2 { color: #df9356; }
+  h3 { color: #76b39d; }
+  h4 { color: #b89fd4; }
+}
+
+// Light Mode: #3a87ad & #c97a3d παλέτα
+html[saved-theme="light"] {
+  a,
+  .internal-link,
+  .external-link {
+    color: #2b6b8a;
+
+    &:hover {
+      color: #a85d24;
+    }
+  }
+
+  strong,
+  b {
+    color: #232b2f;
+  }
+
+  h1 { color: #255d7a; }
+  h2 { color: #a85d24; }
+  h3 { color: #3f7a66; }
+  h4 { color: #695882; }
+}
+
+// In dark mode, hide the light image
+html[saved-theme="dark"] img[alt="og-image.png"] {
+  display: none;
+}
+
+// In light mode, hide the dark image
+html[saved-theme="light"] img[alt="logo_math_long_wb_nowww.png"] {
+  display: none;
+}
