@@ -57,3 +57,19 @@ html[saved-theme="dark"] img[alt="og-image.png"] {
 html[saved-theme="light"] img[alt="logo_math_long_wb_nowww.png"] {
   display: none;
 }
+
+.embed-title.markdown-embed-title {
+  font-weight: 600;
+  line-height: 1.3;
+  font-size: 1.25rem; // Adjust to match your h3 size
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+html[saved-theme="dark"] .embed-title.markdown-embed-title {
+  color: #76b39d; // Matches your dark-mode H3 color
+}
+
+html[saved-theme="light"] .embed-title.markdown-embed-title {
+  color: #3f7a66; // Matches your light-mode H3 color
+}
