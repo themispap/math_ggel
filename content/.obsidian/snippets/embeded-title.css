@@ -1,0 +1,7 @@
+.embed-title.markdown-embed-title {
+  font-weight: 600;
+  line-height: 1.3;
+  font-size: 1.25rem; // Adjust to match your h3 size
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
