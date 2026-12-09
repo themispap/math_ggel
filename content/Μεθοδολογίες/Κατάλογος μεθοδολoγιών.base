@@ -11,5 +11,5 @@ views:
       - property: α/α
         direction: ASC
     columnSize:
-      file.name: 514
+      file.name: 475
       note.Ενότητα: 301
