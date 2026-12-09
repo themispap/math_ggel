@@ -7,6 +7,7 @@ views:
     order:
       - file.name
       - Ενότητα
+      - α/α
     sort:
       - property: α/α
         direction: ASC
