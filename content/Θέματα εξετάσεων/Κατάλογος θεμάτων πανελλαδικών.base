@@ -1,3 +1,6 @@
+properties:
+  file.name:
+    displayName: Όνομα
 views:
   - type: table
     name: Προβολή

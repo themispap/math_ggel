@@ -1,3 +1,6 @@
+properties:
+  file.name:
+    displayName: Ορισμός
 views:
   - type: table
     name: Λίστα ορισμών

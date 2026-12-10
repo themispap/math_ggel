@@ -1,3 +1,9 @@
+formulas:
+  Χωρίς τίτλο: ""
+  Εμφάνιση: file.backlinks.filter(value.asFile().name.startsWith("Θέμα") || value.asFile().name.startsWith("Άσκηση"))
+properties:
+  file.name:
+    displayName: Μεθοδολογία
 views:
   - type: table
     name: Προβολή
@@ -6,10 +12,9 @@ views:
         - note["Τύπος σημείωσης"] == "Μεθοδολογία"
     order:
       - file.name
-      - Ενότητα
+      - formula.Εμφάνιση
     sort:
       - property: α/α
         direction: ASC
     columnSize:
-      file.name: 475
-      note.Ενότητα: 301
+      file.name: 390

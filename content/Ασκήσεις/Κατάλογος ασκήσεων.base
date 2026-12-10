@@ -1,3 +1,6 @@
+properties:
+  file.name:
+    displayName: Άσκηση
 views:
   - type: table
     name: Προβολή
