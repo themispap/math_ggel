@@ -1,6 +1,6 @@
 formulas:
   Χωρίς τίτλο: ""
-  Εμφάνιση: link(file.name,file.backlinks.filter(value.asFile().name.startsWith("Θέμα")))
+  Εμφάνιση: file.backlinks.filter(value.asFile().name.startsWith("Θέμα")).map(link(value, value.asFile().name))
 properties:
   file.name:
     displayName: Μεθοδολογία
