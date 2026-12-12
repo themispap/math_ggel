@@ -11,6 +11,7 @@ views:
       and:
         - note["Τύπος σημείωσης"] == "Μεθοδολογία"
     order:
+      - α/α
       - file.name
       - formula.Εμφάνιση
     sort:
