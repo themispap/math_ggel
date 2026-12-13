@@ -6,7 +6,7 @@ views:
     filters:
       and:
         - note["Τύπος σημείωσης"] == "Μεθοδολογία"
-        - note["α/α"] < 208
+        - note["α/α"] < 2081
     order:
       - file.name
     sort:

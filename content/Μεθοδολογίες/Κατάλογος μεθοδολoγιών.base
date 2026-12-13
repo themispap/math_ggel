@@ -11,11 +11,11 @@ views:
       and:
         - note["Τύπος σημείωσης"] == "Μεθοδολογία"
     order:
-      - α/α
       - file.name
       - formula.Εμφάνιση
     sort:
       - property: α/α
         direction: ASC
     columnSize:
-      file.name: 390
+      file.name: 258
+      formula.Εμφάνιση: 240
