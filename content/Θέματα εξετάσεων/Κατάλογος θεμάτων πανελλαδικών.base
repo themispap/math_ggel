@@ -13,9 +13,10 @@ views:
     order:
       - file.name
       - Θέμα
-      - Έτος
       - Επαναληπτικές
     sort:
+      - property: Έτος
+        direction: DESC
       - property: Επαναληπτικές
         direction: ASC
       - property: Θέμα
