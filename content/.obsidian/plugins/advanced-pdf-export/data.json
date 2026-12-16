@@ -61,7 +61,7 @@
   "autoBreakH1": false,
   "autoBreakH2": false,
   "includeFilenameAsTitle": false,
-  "previewScale": 0.7,
+  "previewScale": 1,
   "customPageWidth": 210,
   "customPageHeight": 297,
   "headerHeight": 0,
