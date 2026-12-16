@@ -1,3 +1,5 @@
+formulas:
+  Εμφάνιση: file.backlinks.filter(value.asFile().name.startsWith("Θέμα")).map(link(value, value.asFile().name))
 properties:
   file.name:
     displayName: Θεώρημα
@@ -13,6 +15,7 @@ views:
     order:
       - file.name
       - Ενότητα
+      - formula.Εμφάνιση
     sort:
       - property: α/α
         direction: ASC

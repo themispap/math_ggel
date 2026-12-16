@@ -1,6 +1,11 @@
+formulas:
+  Εμφάνιση: file.backlinks.filter(value.asFile().name.startsWith("Θέμα")).map(link(value, value.asFile().name))
+  "": file.backlinks.filter(value.asFile().name.startsWith("Θέμα")).map(link(value, value.asFile().name))
 properties:
   file.name:
     displayName: Ορισμός
+  formula.:
+    displayName: Εμφάνιση
 views:
   - type: table
     name: Λίστα ορισμών
@@ -10,6 +15,7 @@ views:
     order:
       - file.name
       - Ενότητα
+      - formula.
     sort:
       - property: α/α
         direction: ASC
