@@ -19,6 +19,19 @@
               "icon": "lucide-table",
               "title": "Κατάλογος ορισμών"
             }
+          },
+          {
+            "id": "af9b70b2a4125302",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Θεωρία/Κατάλογος θεωρημάτων.base",
+                "viewName": "Λίστα θεωρημάτων"
+              },
+              "icon": "lucide-table",
+              "title": "Κατάλογος θεωρημάτων"
+            }
           }
         ]
       },
